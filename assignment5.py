@@ -1,4 +1,4 @@
-# ===========================
+# ===========Activity 1================
 # Classe de base : Smartphone
 # ===========================
 class Smartphone:
@@ -51,3 +51,42 @@ print("💰 Nouveau prix :", phone1.get_price())
 gaming_phone = GamingSmartphone("Asus", "ROG Phone 7", 1499, "Adreno 740")
 gaming_phone.info()
 gaming_phone.play_game("Genshin Impact")
+
+
+
+
+# ===========ACtivity 2================
+# Classe de base : Vehicle
+# ===========================
+class Vehicle:
+    def move(self):
+        print("Le véhicule se déplace.")
+
+# ===========================
+# Classe fille : Car
+# ===========================
+class Car(Vehicle):
+    def move(self):
+        print("🚗 La voiture conduit sur la route.")
+
+# ===========================
+# Classe fille : Plane
+# ===========================
+class Plane(Vehicle):
+    def move(self):
+        print("✈️ L'avion vole dans le ciel.")
+
+# ===========================
+# Classe fille : Boat
+# ===========================
+class Boat(Vehicle):
+    def move(self):
+        print("⛵ Le bateau navigue sur l'eau.")
+
+
+# ======== TEST =========
+vehicles = [Car(), Plane(), Boat()]
+
+for v in vehicles:
+    v.move()  # Polymorphisme : même méthode, comportement différent
+
